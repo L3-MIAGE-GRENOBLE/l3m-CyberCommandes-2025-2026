@@ -19,7 +19,7 @@ Le système CyberCommandes propose :
 
 - une solution qui priorise la livraison des colis lourds,
 
-Je peux comparer les solutions sur la carte.
+Je peux comparer les solutions sur la (ou les) carte(s).
 
 J'en réutilise une et je l'adapte pour tenir compte de contraintes que le système ne connait pas (il y a des travaux dans le secteur Fontaine Sud. Il faut donc éviter de passer par là). 
 
